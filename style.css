@@ -1,0 +1,47 @@
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #23262f;
+  color: #b6ff2e;
+  scroll-behavior: smooth;
+}
+
+.mysignupbtn {
+  background-color: #b6ff2e;
+}
+
+.secmyheading {
+  background-color: #b6ff2e;
+}
+
+.thee-columns {
+  color: #23262f;
+}
+.thee-columns button {
+  background-color: #23262f;
+  color: #b6ff2e;
+}
+
+.myimgdiv {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background-color: #23262f;
+  margin: auto;
+}
+
+.mydivcol7 {
+  color: #23262f;
+}
+
+.mydivcol5 {
+  color: #23262f;
+}
+
+.myleft {
+  color: #23262f;
+}
+
+.myright {
+  color: #23262f;
+}
